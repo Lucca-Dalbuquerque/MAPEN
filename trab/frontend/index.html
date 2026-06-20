@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAPEN</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone">
+    <div class="screen-container">
+      <section class="screen screen-login active" id="loginScreen">
+        <div class="brand-box">
+          <div class="brand-icon brand-icon-left">🌍</div>
+          <div class="brand-icon brand-icon-right">🔌</div>
+        </div>
+        <h1>MAPEN</h1>
+        <p class="screen-title">LOGIN:</p>
+        <div class="field-group">
+          <input id="loginUsername" type="text" placeholder="Digite seu login" />
+        </div>
+        <p class="screen-title">SENHA:</p>
+        <div class="field-group">
+          <input id="loginPassword" type="password" placeholder="Digite sua senha" />
+        </div>
+        <button class="primary-button" id="loginButton">ENTRAR</button>
+        <button class="secondary-button" id="createAccountButton">CRIAR CONTA</button>
+        <p class="status-text" id="loginStatus"></p>
+      </section>
+
+      <section class="screen screen-menu" id="menuScreen">
+        <div class="header-row">
+          <button class="icon-button" id="menuBackButton">←</button>
+          <div class="brand-box small">
+            <div class="brand-icon brand-icon-left">🌍</div>
+            <div class="brand-icon brand-icon-right">🔌</div>
+          </div>
+          <button class="icon-button" id="menuAddButton">＋</button>
+        </div>
+        <h2>MAPEN</h2>
+        <p class="menu-title">MENU PRINCIPAL</p>
+        <div class="menu-list">
+          <button class="menu-item" data-action="create">
+            <span class="menu-badge">3</span>
+            <span>Criar Registro de Energia</span>
+          </button>
+          <button class="menu-item" data-action="list">
+            <span class="menu-badge">4</span>
+            <span>Registros de Energia</span>
+          </button>
+          <button class="menu-item" data-action="loss">
+            <span class="menu-badge">7</span>
+            <span>Mostrar Energia Perdida</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="screen screen-form" id="formScreen">
+        <div class="header-row">
+          <button class="icon-button" id="formBackButton">←</button>
+          <div class="brand-box small">
+            <div class="brand-icon brand-icon-left">🌍</div>
+            <div class="brand-icon brand-icon-right">🔌</div>
+          </div>
+          <div class="spacer"></div>
+        </div>
+        <h2>NOVO REGISTRO</h2>
+        <label>REGIÃO:</label>
+        <div class="field-group">
+          <input id="fieldRegion" type="text" placeholder="Digite a região" />
+        </div>
+        <label>PERÍODO:</label>
+        <div class="field-group">
+          <input id="fieldPeriod" type="text" placeholder="Ex: 06/2026" />
+        </div>
+        <label>ENERGIA DISTRIBUÍDA:</label>
+        <div class="field-group">
+          <input id="fieldDistributed" type="number" placeholder="kWh" />
+        </div>
+        <label>ENERGIA CONSUMIDA:</label>
+        <div class="field-group">
+          <input id="fieldConsumed" type="number" placeholder="kWh" />
+        </div>
+        <button class="primary-button" id="formSaveButton">SALVAR »</button>
+        <p class="status-text" id="formStatus"></p>
+      </section>
+
+      <section class="screen screen-list" id="listScreen">
+        <div class="header-row">
+          <button class="icon-button" id="listBackButton">←</button>
+          <div class="brand-box small">
+            <div class="brand-icon brand-icon-left">🌍</div>
+            <div class="brand-icon brand-icon-right">🔌</div>
+          </div>
+          <button class="icon-button" id="listAddButton">＋</button>
+        </div>
+        <h2>REGISTROS</h2>
+        <div id="recordsContainer" class="records-list"></div>
+        <p class="status-text" id="listStatus"></p>
+      </section>
+
+      <section class="screen screen-loss" id="lossScreen">
+        <div class="header-row">
+          <button class="icon-button" id="lossBackButton">←</button>
+          <div class="brand-box small">
+            <div class="brand-icon brand-icon-left">🌍</div>
+            <div class="brand-icon brand-icon-right">🔌</div>
+          </div>
+          <div class="spacer"></div>
+        </div>
+        <h2>ENERGIA PERDIDA</h2>
+        <p class="loss-label">TOTAL PERDIDO (KW/H):</p>
+        <div class="loss-card" id="lossTotal">0</div>
+        <p class="loss-label">VALOR TOTAL (R$):</p>
+        <div class="loss-card" id="lossValue">R$ 0,00</div>
+        <p class="loss-subtitle">POR REGISTRO</p>
+        <div id="lossList" class="loss-list"></div>
+      </section>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
