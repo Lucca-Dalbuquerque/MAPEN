@@ -1,1 +1,14 @@
-[{"regiao": "cordeiro", "periodo": "19/08/90", "energia_consumida": 200.0, "energia_distribuida": 400.0}, {"regiao": "cordeiro", "periodo": "29/08/29", "energia_consumida": 27800.0, "energia_distribuida": 30765.0}]
+[
+  {
+    "regiao": "gracas",
+    "periodo": "206-06",
+    "energia_consumida": 1500,
+    "energia_distribuida": 14000
+  },
+  {
+    "regiao": "Graças",
+    "periodo": "05/2025",
+    "energia_consumida": 10100,
+    "energia_distribuida": 16500
+  }
+]

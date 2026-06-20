@@ -1,0 +1,281 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eef1f4;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.phone {
+  width: 360px;
+  max-width: 360px;
+  height: 760px;
+  background: #ffffff;
+  border-radius: 52px;
+  border: 14px solid #000000;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+  position: relative;
+}
+
+.screen-container {
+  width: 100%;
+  height: 100%;
+  padding: 20px 20px 10px;
+  overflow-y: auto;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+.brand-box {
+  width: 120px;
+  height: 60px;
+  border-radius: 32px;
+  background: linear-gradient(135deg, #1f4f20 0%, #d7f5ca 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 24px;
+}
+
+.brand-box.small {
+  width: auto;
+  background: transparent;
+  margin: 0;
+  justify-self: center;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 18px;
+  background: #185100;
+}
+
+.brand-icon-right {
+  background: #c9f2c1;
+  color: #0a3405;
+}
+
+h1,
+h2 {
+  margin: 0;
+  text-align: center;
+  font-size: 28px;
+  letter-spacing: 0.05em;
+}
+
+.screen-title,
+.menu-title,
+.loss-label,
+.loss-subtitle {
+  margin: 20px 0 8px;
+  text-align: center;
+  color: #444;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.field-group {
+  margin-bottom: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 15px;
+  border: 1px solid #e4d7d7;
+  background: #f9efef;
+  font-size: 15px;
+  color: #1b1b1b;
+}
+
+input:focus {
+  outline: 2px solid #a6d6a0;
+}
+
+.primary-button,
+.secondary-button,
+.menu-item,
+.icon-button {
+  cursor: pointer;
+}
+
+.primary-button {
+  width: 100%;
+  padding: 14px 20px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 28px;
+  background: #c8f1c7;
+  color: #0e3f1a;
+  font-size: 16px;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.secondary-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px 20px;
+  border: 1px solid #d2d2d2;
+  border-radius: 28px;
+  background: #ffffff;
+  color: #444;
+  font-size: 14px;
+}
+
+.status-text {
+  margin-top: 14px;
+  text-align: center;
+  color: #b60016;
+  min-height: 24px;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.icon-button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #dcdcdc;
+  background: #ffffff;
+  color: #232323;
+  font-size: 18px;
+  display: grid;
+  place-items: center;
+}
+
+.menu-title {
+  margin-top: 12px;
+}
+
+.menu-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 20px;
+  background: #f3d9d9;
+  color: #1f1f1f;
+  text-align: left;
+  font-size: 14px;
+}
+
+.menu-item.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.menu-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #165524;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.records-list,
+.loss-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.record-card,
+.loss-item {
+  padding: 16px;
+  border-radius: 20px;
+  background: #f9e7e7;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.04);
+}
+
+.record-card h3 {
+  margin: 0 0 6px;
+  text-transform: capitalize;
+}
+
+.record-card p,
+.loss-item p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #2f2f2f;
+}
+
+.record-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.action-button {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.loss-card {
+  width: 100%;
+  border-radius: 18px;
+  background: #f5e4e4;
+  padding: 18px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f1f1f;
+  text-align: center;
+}
+
+.loss-subtitle {
+  margin-top: 24px;
+}
+
+.loss-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.loss-item span {
+  font-weight: 700;
+  color: #1f591c;
+}
+
+.spacer {
+  width: 44px;
+  height: 44px;
+}
